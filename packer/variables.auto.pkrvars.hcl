@@ -1,4 +1,4 @@
-libsonata_commit         = "v0.3.0"
+libsonata_commit         = "v0.3.1"
 libsonatareport_commit   = "2.1.0"
 neurodamus_commit        = "4.4.1"
 neuron_commit            = "1a6d545679d19d5223e3f0158186f41a315e5f6f"
