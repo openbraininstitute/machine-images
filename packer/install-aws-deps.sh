@@ -11,8 +11,9 @@ EFA_VERSION=1.47.0
 # Several major versions can be installed side by side (each goes to
 # /opt/aws/pcs/scheduler/slurm-<major>); at boot, the PCS agent starts the newest
 # installed slurmd that is compatible with the cluster controller's version.
-# Keeping the cluster's current version next to the target one lets the same
-# AMI work before and after the controller is updated (rolling update):
+# For a controller version update, list the cluster's current version next to
+# the target one, so the same AMI works before and after the controller is
+# updated (rolling update), and drop the old one once all clusters moved:
 # https://docs.aws.amazon.com/pcs/latest/userguide/working-with_clusters_version_update.html
 #
 # Supported versions / EOL dates:
@@ -20,8 +21,6 @@ EFA_VERSION=1.47.0
 # Release notes:
 # https://docs.aws.amazon.com/pcs/latest/userguide/slurm-versions_release-notes.html
 PCS_SLURM_INSTALLERS=(
-   # 25.05 is EOL on 2026-11-30; drop it once all clusters run 26.05
-   "25.05.9-2 43840f51773c8ffc2ee055f1a035d281532c3fe48ba37eb6e227f62c1d5091c2"
    "26.05.5-2 d079c49c9edd1ae02e668b754cc8fa13953924d23a36355617bf137662a3a51a"
 )
 
